@@ -48,9 +48,9 @@ Do not use a dictionary in the program. Instead, skip the already checked letter
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - the outer `for` goes over the characters and skips the ones already in the `chars_in_string` set (no dictionary); for every new character the inner `for index, c in enumerate(string)` loop (no `range`) prints the indexes where it occurs and counts them, and the count is printed in brackets. |
 
 ## How to run
 
@@ -64,4 +64,17 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example input/output:
+
+```
+Kasia ma psa
+K: 0 (1)
+a: 1 4 7 11 (4)
+s: 2 10 (2)
+i: 3 (1)
+ : 5 8 (2)
+m: 6 (1)
+p: 9 (1)
 ```
