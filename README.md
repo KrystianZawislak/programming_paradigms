@@ -119,7 +119,7 @@ under **Task description (EN)**.
 | [3](exam_practice/2_control_statements/03_upside_down_trees/) | Upside-Down Trees in Python | [3](class_exercises/2_control_statements/03_christmas_trees/) | ✅ |
 | [4](exam_practice/2_control_statements/04_counting_letters/) | Counting 'o' and 'O' | [4](class_exercises/2_control_statements/04_counting_letters/) | ✅ |
 | [5](exam_practice/2_control_statements/05_letter_indexes_enumerate/) | Indexes of 'o' and 'O' | [5](class_exercises/2_control_statements/05_letter_indexes_enumerate/) | ✅ |
-| [6](exam_practice/2_control_statements/06_multiplication_table_12x12/) | Multiplication Table 12x12 | [6](class_exercises/2_control_statements/06_multiplication_table/) | ⬜ |
+| [6](exam_practice/2_control_statements/06_multiplication_table_12x12/) | Multiplication Table 12x12 | [6](class_exercises/2_control_statements/06_multiplication_table/) | ✅ |
 | [7](exam_practice/2_control_statements/07_guess_the_number_while_else/) | Guess the Number 1-20 (while-else) | [7](class_exercises/2_control_statements/07_guess_the_number_while_else/) | ⬜ |
 | [8](exam_practice/2_control_statements/08_months_match/) | Months of the Year (match) | [8](class_exercises/2_control_statements/08_days_of_week_match/) | ⬜ |
 | [9](exam_practice/2_control_statements/09_coins_50_zl/) | Making 50 zł from Coins | [9](class_exercises/2_control_statements/09_coins_100_zl/) | ⬜ |
