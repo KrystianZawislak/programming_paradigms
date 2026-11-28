@@ -30,9 +30,9 @@ Write code that prints (using a loop going over the whole dictionary) the phone 
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - the dictionary with `(name, surname)` tuple keys; one `print` reads Marek Wiśniewski's number by the tuple key, and a `for name, surname in contacts` loop unpacks every key and prints the numbers of both Zielińska contacts. |
 
 ## How to run
 
@@ -46,4 +46,12 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+698777111
+501202303
+722444555
 ```
