@@ -22,9 +22,9 @@ In the program, sum the tuples of the list:
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - a `for x, y in list_of_tuples` loop unpacks every pair and `append`s `x + y` to a new list, without `sum`; the commented-out line is the same thing as a list comprehension. |
 
 ## How to run
 
@@ -38,4 +38,10 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+[11, 15, 19, 23, 27]
 ```

@@ -129,7 +129,7 @@ under **Task description (EN)**.
 
 | #   | Title | Based on | Status |
 | --- | ----- | -------- | ------ |
-| [11](exam_practice/3_collections/11_tuple_sums/) | Sums of Tuples | [11](class_exercises/3_collections/11_tuple_sums/) | ⬜ |
+| [11](exam_practice/3_collections/11_tuple_sums/) | Sums of Tuples | [11](class_exercises/3_collections/11_tuple_sums/) | ✅ |
 | [12](exam_practice/3_collections/12_leap_years_list_comprehension/) | Leap Years (list comprehension) | [12](class_exercises/3_collections/12_leap_years_list_comprehension/) | ⬜ |
 | [13](exam_practice/3_collections/13_phone_number_to_words/) | Digits to Words (dictionary) | [13](class_exercises/3_collections/13_digits_to_words/) | ⬜ |
 | [14](exam_practice/3_collections/14_roman_numerals/) | Roman Numerals to Integers | [14](class_exercises/3_collections/14_roman_numerals/) | ⬜ |
