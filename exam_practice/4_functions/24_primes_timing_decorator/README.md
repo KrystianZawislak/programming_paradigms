@@ -54,9 +54,9 @@ Run both functions and observe their execution times.
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - the `time` decorator's `wrapper(*args, **kwargs)` measures the call with `perf_counter`, prints the time and returns the result; `prime_numbers(n)` checks the dividers up to the square root with `for-else` (exercise 10), `sieve(n)` is the sieve of Eratosthenes (a list of `n + 1` flags, crossing out the multiples from `checker*checker` with a step of `checker`, then collecting the indexes left `True` with `enumerate`); both are decorated by hand and `main` prints how many primes they find for n = 200000. |
 
 ## How to run
 
@@ -70,4 +70,13 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output (the times depend on the machine):
+
+```
+time: 0.1210388746112585
+17984
+time: 0.008913458324968815
+17984
 ```
