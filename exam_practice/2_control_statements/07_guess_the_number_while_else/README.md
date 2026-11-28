@@ -32,9 +32,9 @@ print(random.randint(1, 10))
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - draws a number from 1-20 with `random.randint`; `while attempts < 4` reads a guess, prints the success message and `break`s when it is right, otherwise prints "Higher" or "Lower" and counts the attempt; the `else` of the loop runs only without `break` and prints the defeat message with the drawn number. |
 
 ## How to run
 
@@ -48,4 +48,27 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example input/output (the drawn number was 13):
+
+```
+10
+Higher
+15
+Lower
+13
+Victory 13
+```
+
+```
+1
+Higher
+2
+Higher
+20
+Lower
+4
+Higher
+Defeat 13
 ```
