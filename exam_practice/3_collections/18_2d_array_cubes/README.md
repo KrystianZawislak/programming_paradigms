@@ -16,9 +16,9 @@ Write a program that creates a two-dimensional array using lists - so that an el
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - one nested list comprehension creates 4 rows of 6 zeros, so the elements are accessed C-style as `cubes[row][col]`; two nested `for` loops fill it row by row with the cubes of consecutive integers from 1 (`cubes[0][0] = 1`, `cubes[0][1] = 8`, ...) and the array is printed. |
 
 ## How to run
 
@@ -32,4 +32,10 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+[[1, 8, 27, 64, 125, 216], [343, 512, 729, 1000, 1331, 1728], [2197, 2744, 3375, 4096, 4913, 5832], [6859, 8000, 9261, 10648, 12167, 13824]]
 ```

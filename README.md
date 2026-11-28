@@ -136,7 +136,7 @@ under **Task description (EN)**.
 | [15](exam_practice/3_collections/15_contacts_tuple_keys/) | Contacts (dictionary with tuple keys) | [15](class_exercises/3_collections/15_contacts_tuple_keys/) | ✅ |
 | [16](exam_practice/3_collections/16_letter_positions/) | Letter Positions | [16](class_exercises/3_collections/16_letter_positions/) | ✅ |
 | [17](exam_practice/3_collections/17_words_to_number/) | Words to Number (60-99) | [17](class_exercises/3_collections/17_words_to_number/) | ✅ |
-| [18](exam_practice/3_collections/18_2d_array_cubes/) | 2D Array from Lists (cubes) | [18](class_exercises/3_collections/18_2d_array_from_lists/) | ⬜ |
+| [18](exam_practice/3_collections/18_2d_array_cubes/) | 2D Array from Lists (cubes) | [18](class_exercises/3_collections/18_2d_array_from_lists/) | ✅ |
 
 ### 4. Functions (Funkcje)
 
