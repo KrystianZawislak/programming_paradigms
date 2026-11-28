@@ -42,9 +42,9 @@ Drawing a single tree should be done in one `for` loop (using `range` and 'multi
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - a `while height != 5` loop reads the height, picks `@` when it is divisible by 3 and `+` otherwise, and one `for row in range(1, height + 1)` loop prints `row - 1` spaces and `(height - row) * 2 + 1` characters with string multiplication; the tree of height 5 is drawn too, then the program ends. |
 
 ## How to run
 
@@ -58,4 +58,27 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example input/output:
+
+```
+3
+@@@@@
+ @@@
+  @
+
+4
++++++++
+ +++++
+  +++
+   +
+
+5
++++++++++
+ +++++++
+  +++++
+   +++
+    +
+
 ```

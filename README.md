@@ -116,7 +116,7 @@ under **Task description (EN)**.
 
 | #   | Title | Based on | Status |
 | --- | ----- | -------- | ------ |
-| [3](exam_practice/2_control_statements/03_upside_down_trees/) | Upside-Down Trees in Python | [3](class_exercises/2_control_statements/03_christmas_trees/) | ⬜ |
+| [3](exam_practice/2_control_statements/03_upside_down_trees/) | Upside-Down Trees in Python | [3](class_exercises/2_control_statements/03_christmas_trees/) | ✅ |
 | [4](exam_practice/2_control_statements/04_counting_letters/) | Counting 'o' and 'O' | [4](class_exercises/2_control_statements/04_counting_letters/) | ⬜ |
 | [5](exam_practice/2_control_statements/05_letter_indexes_enumerate/) | Indexes of 'o' and 'O' | [5](class_exercises/2_control_statements/05_letter_indexes_enumerate/) | ⬜ |
 | [6](exam_practice/2_control_statements/06_multiplication_table_12x12/) | Multiplication Table 12x12 | [6](class_exercises/2_control_statements/06_multiplication_table/) | ⬜ |
