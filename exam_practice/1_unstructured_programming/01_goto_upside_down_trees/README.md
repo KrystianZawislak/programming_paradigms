@@ -46,9 +46,9 @@ Instead, you can (and even have to) use goto.
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.c` | Solution - not written yet. |
+| File     | Description |
+| -------- | ----------- |
+| `main.c` | Solution - written only with `goto` and labels (`begin`, `draw_row`, `draw_char`, `end`), no loops, `else` or extra braces; `scanf`'s return value ends the program on invalid input, `c` is `@` when the height is divisible by 3 and `+` otherwise, `row` counts down from the height, `printf("%*s", height - row, "")` prints the indentation and each row has `2 * row - 1` characters; after drawing a tree of height 5 the program ends. |
 
 ## How to run
 
@@ -64,4 +64,31 @@ Windows (MinGW):
 ```powershell
 gcc main.c -o ex1.exe
 .\ex1.exe
+```
+
+Windows (Visual Studio Developer Command Prompt):
+
+```bat
+cl main.c
+main.exe
+```
+
+Example input/output:
+
+```
+3
+@@@@@
+ @@@
+  @
+4
++++++++
+ +++++
+  +++
+   +
+5
++++++++++
+ +++++++
+  +++++
+   +++
+    +
 ```

@@ -109,7 +109,7 @@ under **Task description (EN)**.
 
 | #   | Title | Based on | Status |
 | --- | ----- | -------- | ------ |
-| [1](exam_practice/1_unstructured_programming/01_goto_upside_down_trees/) | Upside-Down Trees (`goto`) | [1](class_exercises/1_unstructured_programming/01_goto_christmas_trees/) | ⬜ |
+| [1](exam_practice/1_unstructured_programming/01_goto_upside_down_trees/) | Upside-Down Trees (`goto`) | [1](class_exercises/1_unstructured_programming/01_goto_christmas_trees/) | ✅ |
 | [2](exam_practice/1_unstructured_programming/02_difference_and_quotient_pointer/) | Difference and Quotient (return value vs. pointer) | [2](class_exercises/1_unstructured_programming/02_sum_and_product_pointer/) | ⬜ |
 
 ### 2. Control statements (Instrukcje sterujące)
