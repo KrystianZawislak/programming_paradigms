@@ -16,9 +16,9 @@ Write a program that counts (and prints) how many letters 'o' and 'O' there are 
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - a `for` loop goes over the characters of the input string and a single `if char in key_chars` (the tuple `('o', 'O')`) increments the counter; no `range`, `lower` or `count`. |
 
 ## How to run
 
@@ -32,4 +32,11 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example input/output:
+
+```
+Ola ma ogromnego kota O
+6
 ```
