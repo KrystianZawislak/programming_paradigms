@@ -28,9 +28,9 @@ Check the correctness with the ranges 2090-2110 - the year 2100 must not appear 
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - reads the start and end year by unpacking a generator of two `int(input())` calls, and one list comprehension over `range(start_year, end_year + 1)` keeps the years divisible by 4 but not by 100, or divisible by 400. |
 
 ## How to run
 
@@ -44,4 +44,18 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example input/output (two separate runs):
+
+```
+2090
+2110
+[2092, 2096, 2104, 2108]
+```
+
+```
+1590
+1610
+[1592, 1596, 1600, 1604, 1608]
 ```
