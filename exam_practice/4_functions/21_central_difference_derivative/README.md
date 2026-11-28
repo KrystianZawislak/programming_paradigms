@@ -56,9 +56,9 @@ Implement the function x^3 yourself - it is enough to write a function that take
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - `derivative(func, x, h=0.001)` gets a function as an argument and returns the central difference quotient `(func(x + h) - func(x - h)) / (2*h)`; `x_third_power` returns `x*x*x`; `main` prints the derivative of `math.cos` at 0 and at π/2 and of x³ at 2 with `h = 0.0001`. |
 
 ## How to run
 
@@ -72,4 +72,12 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+0.0
+-0.9999998333332315
+12.00000001001289
 ```
