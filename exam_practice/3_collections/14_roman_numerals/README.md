@@ -32,9 +32,9 @@ Print the sum, i.e. the 'Arabic' value. Test the program with MCMXCIV (1994), CD
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - two dictionaries (single Roman digits and the six two-character pairs IV, IX, XL, XC, CD, CM); a `while` loop up to the second-to-last character slices two letters with `[index:index+2]`, adds the pair's value and moves by 2 if it is a pair, otherwise adds the value of the first letter and moves by 1; after the loop the last character (`[-1]`) is added only if the last two characters (`[-2:]`) are not a pair. |
 
 ## How to run
 
@@ -48,4 +48,21 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example input/output (three separate runs):
+
+```
+MCMXCIV
+1994
+```
+
+```
+CDXLIV
+444
+```
+
+```
+MMXXVI
+2026
 ```
