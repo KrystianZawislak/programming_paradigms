@@ -16,9 +16,9 @@ Write a second version of the program from [exercise 4](../04_counting_letters/)
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - `for i, char in enumerate(string)` gives the index of every character without `range` or any arithmetic, and `if char in key_chars` (the tuple `('o', 'O')`) prints the letter with its index. |
 
 ## How to run
 
@@ -32,4 +32,16 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example input/output:
+
+```
+Ola ma ogromnego kota O
+O 0
+o 7
+o 10
+o 15
+o 18
+O 22
 ```
