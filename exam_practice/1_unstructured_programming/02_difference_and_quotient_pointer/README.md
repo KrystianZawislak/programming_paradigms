@@ -30,9 +30,9 @@ The result will probably be fine - but check what happens when we swap the order
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.c` | Solution - not written yet. |
+| File     | Description |
+| -------- | ----------- |
+| `main.c` | Solution - `difference_and_quotient(a, b, pointer)` writes `a / b` through the pointer and returns `a - b`; `main` defines only `quotient`, passes `&quotient` to the function and prints the quotient and the difference with one `printf`; the commented-out `printf` is the swapped order (difference first). |
 
 ## How to run
 
@@ -49,3 +49,14 @@ Windows (MinGW):
 gcc main.c -o ex2.exe
 .\ex2.exe
 ```
+
+To check the swapped order, comment out the active `printf`, uncomment the other one and compile again.
+
+Example output (Apple clang 17, arm64, no optimization):
+
+```
+-101924776, 5    # quotient first
+5, 2             # swapped
+```
+
+Clang evaluates the `printf` arguments left to right, so with the quotient first it reads `quotient` before the function writes to it and prints an uninitialized value. The evaluation order is unspecified in C, so the output depends on the compiler.
