@@ -32,9 +32,9 @@ Useful:
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - a dictionary maps the digit characters to words; a `for` loop over the input skips every character that is not a key (`not in`, no `isdigit`), adds `digits[digit] + " "` (square brackets, no `get`) to the string built before the loop and prints the string. |
 
 ## How to run
 
@@ -48,4 +48,16 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example input/output (two separate runs):
+
+```
+600-300-900
+six zero zero three zero zero nine zero zero 
+```
+
+```
++48 512 734 806
+four eight five one two seven three four eight zero six 
 ```
