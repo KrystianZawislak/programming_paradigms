@@ -16,9 +16,9 @@ Write a function that takes a string containing a number in the range 60-99 writ
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - `to_num(string)` uses a dictionary of the tens 60-90 and the units 1-9; if the string has a space it is `split()` into the tens and the unit and their values are added, otherwise the single word (a round ten) is looked up; `main` prints a few example conversions. |
 
 ## How to run
 
@@ -32,4 +32,12 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+73
+70
+3
 ```
