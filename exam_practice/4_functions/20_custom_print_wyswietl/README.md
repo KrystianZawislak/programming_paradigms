@@ -80,9 +80,9 @@ for _ in range(5):
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - `wyswietl(*args, end='\n', sep=' ')` turns every argument into a string with `str`, adds `sep` before each of them and `end` at the end (no `join`), cuts the leading separator with `[len(sep):]` and writes the result with `sys.stdout.write`; `main` runs the example calls from the task. |
 
 ## How to run
 
@@ -96,4 +96,12 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+21.11.2026
+Bilet kosztuje 19.99 zł [1, 2]
+#####
 ```
