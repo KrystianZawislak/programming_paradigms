@@ -28,9 +28,9 @@ Then print the same 10 terms using the second generator, and then in the next lo
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - `lucas_range(n)` yields `n` terms of the Lucas sequence and `lucas_inf()` yields them forever (`while True`); both yield the current term before moving the pair `current, last`; `main` prints the first 10 terms with the first generator, then uses one `lucas_inf()` object in three `enumerate` loops that `break` after the tenth element (`i == 9`), so they continue where the previous one stopped: terms 1-10, the ones divisible by 3 among 11-20 and the even ones among 21-30. |
 
 ## How to run
 
@@ -44,4 +44,13 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 
+2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 
+123, 843, 5778, 
+24476, 103682, 439204, 
 ```
