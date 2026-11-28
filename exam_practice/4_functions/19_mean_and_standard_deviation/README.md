@@ -46,9 +46,9 @@ The standard deviation is: ...
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - one function `avg_deviation(x)` computes the mean in the first `for` loop and the sample standard deviation (divided by `N - 1`, square root as `** (1/2)`) in the second one, without `sum`, and returns both values as a tuple; `main` calls it for `[10,10,10]` and `[2,4,4,4,5,5,7,9]` and prints each result in two lines. |
 
 ## How to run
 
@@ -62,4 +62,13 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+The mean is: 10.0
+The standard deviation is: 0.0
+The mean is: 5.0
+The standard deviation is: 2.138089935299395
 ```
