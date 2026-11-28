@@ -24,9 +24,9 @@ There may be only one statement with the word HOLIDAYS in the program.
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - a single `match` on the number read from the keyboard: one `case` per month, `case 7 | 8` prints "HOLIDAYS!" (the only statement with this word) and `case _` prints "Unknown" for any other value; no `if`/`else` and no loops. |
 
 ## How to run
 
@@ -40,4 +40,21 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example input/output (three separate runs):
+
+```
+3
+March
+```
+
+```
+7
+HOLIDAYS!
+```
+
+```
+13
+Unknown
 ```
