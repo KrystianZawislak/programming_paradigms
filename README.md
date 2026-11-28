@@ -123,7 +123,7 @@ under **Task description (EN)**.
 | [7](exam_practice/2_control_statements/07_guess_the_number_while_else/) | Guess the Number 1-20 (while-else) | [7](class_exercises/2_control_statements/07_guess_the_number_while_else/) | ✅ |
 | [8](exam_practice/2_control_statements/08_months_match/) | Months of the Year (match) | [8](class_exercises/2_control_statements/08_days_of_week_match/) | ✅ |
 | [9](exam_practice/2_control_statements/09_coins_50_zl/) | Making 50 zł from Coins | [9](class_exercises/2_control_statements/09_coins_100_zl/) | ✅ |
-| [10](exam_practice/2_control_statements/10_prime_numbers_for_else/) | Prime Numbers 100-200 (for-else) | [10](class_exercises/2_control_statements/10_prime_numbers_for_else/) | ⬜ |
+| [10](exam_practice/2_control_statements/10_prime_numbers_for_else/) | Prime Numbers 100-200 (for-else) | [10](class_exercises/2_control_statements/10_prime_numbers_for_else/) | ✅ |
 
 ### 3. Collections (Kolekcje)
 

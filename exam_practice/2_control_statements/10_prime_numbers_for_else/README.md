@@ -16,9 +16,9 @@ Write a program that finds (and prints) all prime numbers in the range 100-200. 
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - the outer `for` goes over 100-200, the inner `for` tries every divider from 2 to `number - 1` and `break`s at the first one that divides the number; the `else` of the inner loop runs only without `break`, so it prints the primes. |
 
 ## How to run
 
@@ -32,4 +32,30 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+101
+103
+107
+109
+113
+127
+131
+137
+139
+149
+151
+157
+163
+167
+173
+179
+181
+191
+193
+197
+199
 ```
