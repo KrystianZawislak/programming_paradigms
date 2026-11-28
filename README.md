@@ -145,7 +145,7 @@ under **Task description (EN)**.
 | [19](exam_practice/4_functions/19_mean_and_standard_deviation/) | Mean and Standard Deviation | [19](class_exercises/4_functions/19_mean_and_variance/) | ✅ |
 | [20](exam_practice/4_functions/20_custom_print_wyswietl/) | Custom print Function (wyswietl) | [20](class_exercises/4_functions/20_custom_print_drukuj/) | ✅ |
 | [21](exam_practice/4_functions/21_central_difference_derivative/) | Numerical Derivative (central difference) | [21](class_exercises/4_functions/21_numerical_derivative/) | ✅ |
-| [22](exam_practice/4_functions/22_underscore_decorator/) | String Decorator (spaces to underscores) | [22](class_exercises/4_functions/22_upper_decorator/) | ⬜ |
+| [22](exam_practice/4_functions/22_underscore_decorator/) | String Decorator (spaces to underscores) | [22](class_exercises/4_functions/22_upper_decorator/) | ✅ |
 | [23](exam_practice/4_functions/23_bisection/) | Bisection Method | [23](class_exercises/4_functions/23_bisection/) | ⬜ |
 | [24](exam_practice/4_functions/24_primes_timing_decorator/) | Prime Numbers with a Timing Decorator | [24](class_exercises/4_functions/24_primes_timing_decorator/) | ⬜ |
 

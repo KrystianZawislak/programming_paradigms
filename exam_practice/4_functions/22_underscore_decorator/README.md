@@ -40,9 +40,9 @@ Write a decorator that replaces all spaces in the string returned by a function 
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - the `change_space` decorator's `wrapper(*args, **kwargs)` calls the decorated function and returns its result with every space replaced by `_`; `numer_slownie` (exercise 13 as a function returning the number in words) is decorated with `@change_space`, and `wyswietl` (exercise 20 returning the string instead of printing it) is decorated by hand with `wyswietl = change_space(wyswietl)`; `main` prints the results for "2026" and the four words. |
 
 ## How to run
 
@@ -56,4 +56,12 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output (`wyswietl` returns the string with its `end='\n'`, so `print` adds an empty line after it):
+
+```
+two_zero_two_six_
+Paradygmaty_programowania_są_super
+
 ```
