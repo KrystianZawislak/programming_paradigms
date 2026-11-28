@@ -34,9 +34,9 @@ Using the function, find the root of:
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - `bisec(f, x1, x2, eps=0.0001)` gets the function as a parameter, and while both `|f(center)|` and the width of the interval are greater than `eps` it recomputes the middle and keeps the half where `f` changes sign (`f(x1) * f(center) < 0`); `polynomial` is x³ - x - 2; `main` prints the zero of `math.cos` in (0, 3) and of the polynomial in (-5, 5). |
 
 ## How to run
 
@@ -50,4 +50,11 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+1.57086181640625
+1.5213775634765625
 ```
