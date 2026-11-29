@@ -64,9 +64,9 @@ The test of `float_range` should be done in the `main` function and should consi
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - the generator `float_range(*args)` takes one to three arguments like `range` (`(n)` means `(0.0, n, 1.0)`, `(a, b)` means `(a, b, 1.0)`), ends with a bare `return` (generates nothing) for `k == 0` or a wrong number of arguments, and yields `round(start, 2)` while `start < end` for a positive step or `start > end` for a negative one; `main` prints the five examples from the task in `for` loops. |
 
 ## How to run
 
@@ -80,4 +80,26 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+0.5
+0.9
+1.3
+1.7
+0.5
+0.9
+1.3
+0.5
+1.5
+0.0
+1.0
+2.0
+3.0
+3.0
+2.3
+1.6
+0.9
 ```
