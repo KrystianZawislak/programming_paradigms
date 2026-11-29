@@ -44,9 +44,9 @@ In `main`, create a list containing an octahedron with side 2, an icosahedron wi
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - the shape classes from class exercise 30, with `EquilateralTriangle` and `Square` setting `number_of_sides` (3 and 4) in their constructors; abstract `Solid(Shape)` stores the face list it gets from the derived constructors, sums the face areas in `area` and declares the abstract method `faces`; the `Plato` mixin (no constructor) has only `vertices`, computed from the formula with `faces()` and the number of sides of the first face; `Octahedron` (8 equilateral triangles) and `Icosahedron` (20) inherit from `Solid` and `Plato`, `RegularTriangularPrism` (3 squares + 2 equilateral triangles) inherits only from `Solid` and has its own `vertices` returning 6; `main` prints the name, area and number of vertices of each solid in a loop. |
 
 ## How to run
 
@@ -60,4 +60,12 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+Shape Solid Octahedron 13.856406460551016 6
+Shape Solid Icosahedron 8.660254037844387 12
+Shape Solid Regular triangular prism 34.79422863405995 6
 ```
