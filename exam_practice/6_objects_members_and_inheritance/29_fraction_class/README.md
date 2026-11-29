@@ -42,9 +42,9 @@ Print the current number of objects of the class. Execute `u2=u1` and print the 
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - `Fraction` with private static `__gcd` (Euclid) and `__lcm`; `__add__`/`__sub__` bring both numerators to the LCM of the denominators, `__mul__`/`__truediv__` multiply crosswise, and every operator builds a new `Fraction`, calls `reduce()` and returns it; `__str__` prints `numerator/denominator`; the class method `fromdecimal` counts the digits after `.` in the reversed string, builds `round(decimal * 10**digits)/10**digits` with `cls` and reduces it; the private class attribute `__count` is incremented in `__init__` and decremented in `__del__`, and the static method `count()` returns it. |
 
 ## How to run
 
@@ -59,3 +59,17 @@ Windows:
 ```powershell
 py main.py
 ```
+
+Example output:
+
+```
+10/4 3/8
+23/8
+17/8
+15/16
+20/3
+2
+1
+```
+
+After `u2 = u1` both names point to the 10/4 object, nothing refers to the 3/8 object any more, so Python destroys it and its `__del__` decreases the counter.
