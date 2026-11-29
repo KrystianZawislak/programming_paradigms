@@ -16,9 +16,9 @@ Rework the exercise with the decorator replacing spaces with underscores ([ex22]
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - exercise 22 with the decorator rewritten as the class `ChangeSpace`: `__init__` stores the decorated function and `__call__(*args, **kwargs)` calls it and returns the result with spaces replaced by `_`; `numer_slownie` is decorated with `@ChangeSpace` and `wyswietl` by hand with `wyswietl = ChangeSpace(wyswietl)`. |
 
 ## How to run
 
@@ -32,4 +32,12 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output (`wyswietl` returns the string with its `end='\n'`, so `print` adds an empty line after it):
+
+```
+two_zero_two_six_
+Paradygmaty_programowania_są_super
+
 ```

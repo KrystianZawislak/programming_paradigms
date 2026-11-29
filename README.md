@@ -155,7 +155,7 @@ under **Task description (EN)**.
 | --- | ----- | -------- | ------ |
 | [25](exam_practice/5_subroutines/25_lucas_generators/) | Lucas Sequence Generators | [25](class_exercises/5_subroutines/25_fibonacci_generators/) | ✅ |
 | [26](exam_practice/5_subroutines/26_lucas_iterator_class/) | Lucas Iterator Class | [26](class_exercises/5_subroutines/26_fibonacci_iterator_class/) | ✅ |
-| [27](exam_practice/5_subroutines/27_class_decorator/) | Class-Based String Decorator (spaces to underscores) | [27](class_exercises/5_subroutines/27_class_decorator/) | ⬜ |
+| [27](exam_practice/5_subroutines/27_class_decorator/) | Class-Based String Decorator (spaces to underscores) | [27](class_exercises/5_subroutines/27_class_decorator/) | ✅ |
 | [28](exam_practice/5_subroutines/28_float_range_generator/) | Floating-Point range Generator (float_range) | [28](class_exercises/5_subroutines/28_float_range_generator/) | ⬜ |
 
 ### 6. Objects - members and inheritance (Obiekty - składowe i dziedziczenie)
