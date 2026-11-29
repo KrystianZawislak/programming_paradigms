@@ -140,9 +140,9 @@ Print the third matrix (with `print`).
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - `Matrix` keeps the list of lists in the private `__matrix`; the constructor uses `isinstance` to build it from a `(rows, cols)` tuple filled with `val` (default 0) or takes a ready list of lists; `__getitem__` returns a row for an `int` key (so `m[i][j]` works C-style for reading and writing) or one element for a tuple key (Pascal `m[i, j]`), `__call__(a, b)` reads Matlab-style `m(i, j)`, `__setitem__` always raises `TypeError` (no Pascal-style or whole-row writes), and `__str__` prints the rows between `|`; `main` fills the third matrix with `m1(a, b) - m2[a, b]` in two `for`/`range` loops. |
 
 ## How to run
 
@@ -156,4 +156,24 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+| 2 -1 |
+| 0  4 |
+| 3  1 |
+
+| 2  2 |
+| 2  2 |
+| 2  2 |
+
+| 0  0 |
+| 0  0 |
+| 0  0 |
+
+| 0 -3 |
+|-2  2 |
+| 1 -1 |
 ```
