@@ -52,9 +52,9 @@ Finally, put all the created objects in a list and in a loop print the names of 
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - abstract `Solid(ABC)` with the private `__shape` name (set to "Solid" in `__init__`), a `shape` property whose setter appends the new name after a space, and the abstract method `volume`; `Sphere`, `Cuboid` and `Cylinder` call `super().__init__()`, append their name through the setter and compute their volumes; `Cube` and `EquilateralCylinder` (height = 2r) only call the parent constructor; `main` appends "Cube" and "Equilateral cylinder" to the last two names and prints all names and volumes in a loop. |
 
 ## How to run
 
@@ -68,4 +68,19 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+Solid Sphere
+33.510321638291124
+Solid Cuboid
+24
+Solid Cylinder
+15.707963267948966
+Solid Cuboid Cube
+27
+Solid Cylinder Equilateral cylinder
+50.26548245743669
 ```
