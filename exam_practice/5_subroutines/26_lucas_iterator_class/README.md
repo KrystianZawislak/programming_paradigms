@@ -24,9 +24,9 @@ Copy `main` from the previous exercise and run it after possible small changes.
 
 ## Files
 
-| File | Description |
-| ---- | ----------- |
-| `main.py` | Solution - not written yet. |
+| File      | Description |
+| --------- | ----------- |
+| `main.py` | Solution - `LucasIter(r=inf)` is an iterator class: `__iter__` returns `self`, `__next__` returns the current term and moves the pair `last, current` while `counter <= r`, otherwise raises `StopIteration`; with an argument it is finite, without one (`math.inf`) infinite; `main` takes the terms with `next()` in `range(10)` loops - 10 terms from `LucasIter(10)`, then from one `LucasIter()` object terms 1-10, the ones divisible by 3 among 11-20 and the even ones among 21-30. |
 
 ## How to run
 
@@ -40,4 +40,35 @@ Windows:
 
 ```powershell
 py main.py
+```
+
+Example output:
+
+```
+2
+1
+3
+4
+7
+11
+18
+29
+47
+76
+2
+1
+3
+4
+7
+11
+18
+29
+47
+76
+123
+843
+5778
+24476
+103682
+439204
 ```
