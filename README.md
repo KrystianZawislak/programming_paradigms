@@ -102,6 +102,12 @@ under **Task description (EN)**.
 | [31](class_exercises/6_objects_members_and_inheritance/31_matrix_indexing/) | Matrix with C, Pascal and Matlab Indexing | ✅ |
 | [32](class_exercises/6_objects_members_and_inheritance/32_solids_from_shapes_mixin/) | Solids from Regular Shapes (mixin, multiple inheritance) | ✅ |
 
+### 7. Recursion (Rekurencja)
+
+| #   | Title | Status |
+| --- | ----- | ------ |
+| [33](class_exercises/7_recursion/33_recursive_list_sum/) | Recursive List Sum (plain and tail recursion) | ✅ |
+
 ## Exam practice
 
 
