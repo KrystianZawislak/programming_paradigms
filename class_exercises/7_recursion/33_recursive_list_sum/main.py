@@ -1,4 +1,3 @@
-#skonczone
 def sum_recursive_classic(array_or_tuple):
 
     match array_or_tuple:
