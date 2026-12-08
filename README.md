@@ -108,6 +108,7 @@ under **Task description (EN)**.
 | --- | ----- | ------ |
 | [33](class_exercises/7_recursion/33_recursive_list_sum/) | Recursive List Sum (plain and tail recursion) | ✅ |
 | [34](class_exercises/7_recursion/34_recursive_mean_and_variance/) | Recursive Mean and Variance (tail and plain recursion combined) | ✅ |
+| [35](class_exercises/7_recursion/35_recursive_fibonacci/) | Recursive Fibonacci (plain and tail recursion) | ✅ |
 
 ## Exam practice
 
