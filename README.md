@@ -115,6 +115,7 @@ under **Task description (EN)**.
 | #   | Title | Status |
 | --- | ----- | ------ |
 | [36](class_exercises/8_functional_programming/36_odd_cubes_generator_map_filter/) | Cubes of Odd Numbers (generator expression, map and filter) | ✅ |
+| [37](class_exercises/8_functional_programming/37_remove_vowels_map_filter/) | Removing Vowels (map, filter, join) | ✅ |
 
 ## Exam practice
 
