@@ -30,7 +30,7 @@ In `main`, run both functions on the list [1,2,3,4,5].
 
 | File      | Description |
 | --------- | ----------- |
-| `main.py` | Solution - `odd_numbers_to_cubes_generator` builds the list with `list(...)` from a generator expression that cubes the numbers and keeps only the odd ones (`if number % 2 != 0`); `odd_numbers_to_cubes_map_filter` does the same with `filter` (a lambda keeping the odd numbers) nested inside `map` (a lambda cubing them), turned into a list with `list(...)`; `main` runs both functions on `[1,2,3,4,5]`. |
+| `main.py` | Solution - `odd_numbers_to_cubes_generator` returns a generator expression that cubes the numbers and keeps only the odd ones (`if number % 2 != 0`); `odd_numbers_to_cubes_map_filter` returns the same values as `filter` (a lambda keeping the odd numbers) nested inside `map` (a lambda cubing them); `main` runs both functions on `[1,2,3,4,5]` and turns their results into lists with `list(...)` before printing. |
 
 ## How to run
 
