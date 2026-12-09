@@ -110,6 +110,12 @@ under **Task description (EN)**.
 | [34](class_exercises/7_recursion/34_recursive_mean_and_variance/) | Recursive Mean and Variance (tail and plain recursion combined) | ✅ |
 | [35](class_exercises/7_recursion/35_recursive_fibonacci/) | Recursive Fibonacci (plain and tail recursion) | ✅ |
 
+### 8. Functional programming (Programowanie funkcyjne)
+
+| #   | Title | Status |
+| --- | ----- | ------ |
+| [36](class_exercises/8_functional_programming/36_odd_cubes_generator_map_filter/) | Cubes of Odd Numbers (generator expression, map and filter) | ✅ |
+
 ## Exam practice
 
 
