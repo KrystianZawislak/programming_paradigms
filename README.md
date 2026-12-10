@@ -117,6 +117,7 @@ under **Task description (EN)**.
 | [36](class_exercises/8_functional_programming/36_odd_cubes_generator_map_filter/) | Cubes of Odd Numbers (generator expression, map and filter) | ✅ |
 | [37](class_exercises/8_functional_programming/37_remove_vowels_map_filter/) | Removing Vowels (map, filter, join) | ✅ |
 | [38](class_exercises/8_functional_programming/38_prepend_number_lists_with_even/) | Prepending a Number to Lists with an Even Value (any, map, filter) | ✅ |
+| [39](class_exercises/8_functional_programming/39_primes_filter_all/) | Prime Numbers (filter, all, inner function and lambda) | ✅ |
 
 ## Exam practice
 
