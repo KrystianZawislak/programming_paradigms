@@ -118,6 +118,7 @@ under **Task description (EN)**.
 | [37](class_exercises/8_functional_programming/37_remove_vowels_map_filter/) | Removing Vowels (map, filter, join) | ✅ |
 | [38](class_exercises/8_functional_programming/38_prepend_number_lists_with_even/) | Prepending a Number to Lists with an Even Value (any, map, filter) | ✅ |
 | [39](class_exercises/8_functional_programming/39_primes_filter_all/) | Prime Numbers (filter, all, inner function and lambda) | ✅ |
+| [40](class_exercises/8_functional_programming/40_users_orders_map_filter/) | Users and Orders (map and filter on objects) | ✅ |
 
 ## Exam practice
 
